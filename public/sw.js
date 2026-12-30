@@ -18,6 +18,6 @@ self.addEventListener('fetch', (e) => {
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const key = e.request.mode === 'navigate' ? './' : e.request;
-    return (await cache.match(key, { ignoreSearch: true })) ?? fetch(e.request);
+    return (await cache.match(key, { ignoreSearch: true, ignoreVary: true })) ?? fetch(e.request);
   })());
 });
