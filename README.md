@@ -6,6 +6,8 @@ Recorre con la cámara el borde de los edificios que ves desde tu balcón, terra
 
 **Web e instalación:** https://jacode9.github.io/carasol/
 
+**Guía paso a paso:** [GUIA.md](GUIA.md)
+
 | Un lugar | Lo que tapa el sol | Lista |
 |---|---|---|
 | ![Detalle de un lugar](docs/iphone-lugar.png) | ![Editor del perfil](docs/iphone-horizonte.png) | ![Lista de lugares](docs/iphone-lista.png) |
